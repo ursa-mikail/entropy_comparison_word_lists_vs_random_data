@@ -22,7 +22,8 @@ pip install nltk
 
 ## Usage
 ```python
-python entropy_comparison.py
+python entropy_comparison_basic_demo.py	
+python nltk_entropy_analysis_comparison.py
 ```
 
 The program automatically downloads NLTK data and runs comparisons with configurable word length constraints.
